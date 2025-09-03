@@ -1,0 +1,15 @@
+{
+    "configurations": [
+    {
+        "name": "all_my_leetcode_solutions.cpp",
+        "type": "cppvsdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/LEETCODE.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${fileDirname}",
+        "environment": [],
+        "console": "externalTerminal"
+    }
+    ]
+}
